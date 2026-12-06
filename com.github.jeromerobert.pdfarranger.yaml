@@ -23,8 +23,6 @@ cleanup-commands:
 modules:
 
   - flatpak-module-qpdf-pikepdf/pikepdf.yaml
-  # dependeny of python-dateutil
-  - python3-six.yaml
   - python3-python-dateutil.yaml
   # dependeny of img2pdf
   - python3-flit-core.yaml

@@ -24,6 +24,8 @@ modules:
 
   - flatpak-module-qpdf-pikepdf/pikepdf.yaml
   - python3-python-dateutil.yaml
+  # dependeny of img2pdf
+  - python3-flit-core.yaml
 
   - name: image2pdf
     buildsystem: simple

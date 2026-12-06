@@ -1,6 +1,6 @@
 id: com.github.jeromerobert.pdfarranger
 runtime: org.gnome.Platform
-runtime-version: '50'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 command: pdfarranger
 # We offer a language selection in the settings, therefore install all languages
@@ -23,8 +23,6 @@ cleanup-commands:
 modules:
 
   - flatpak-module-qpdf-pikepdf/pikepdf.yaml
-  # dependeny of python-dateutil
-  - python3-six.yaml
   - python3-python-dateutil.yaml
   # dependeny of img2pdf
   - python3-flit-core.yaml
@@ -54,8 +52,8 @@ modules:
       - -DENABLE_QT8=OFF
       - -DENABLE_BOOST=OFF
     sources:
-      - url: https://poppler.freedesktop.org/poppler-26.07.0.tar.xz
-        sha256: 304832f48f8a47fdca90c6b6d1f684e68f37c10c9a0726f345f4ca9df4ca01e2
+      - url: https://poppler.freedesktop.org/poppler-26.12.0.tar.xz
+        sha256: 1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024
         type: archive
         x-checker-data:
           type: anitya
